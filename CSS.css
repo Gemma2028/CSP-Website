@@ -1,0 +1,80 @@
+@charset "utf-8";
+
+body{
+	background-color: darkseagreen;
+}
+
+img {
+	wdith: 300px;
+}
+
+img:hover {
+	border : dashed 5px dark green;
+	width 400 px;
+	border-radius; 70%;
+}
+
+
+
+h2 {
+	text-decoration : underline wavy gold 5px;
+	color: darkslategrey;
+	 letter-spacing: -2px;
+	word-spacing: 5px;
+	text-shadow; 2px 2px 5px pink;
+}
+   
+img {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 150px;
+}
+
+
+img:hover {
+  box-shadow: 0 0 2px 1px rgba(0, 140, 186, 0.5);
+}
+ 
+#img1 {
+  filter: blur(2px);
+}
+
+#img2 {
+  filter: blur(6px);
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #f1f1f1;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/* Change the link and background color on hover */
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
+ul.a {list-style-type: circle;} 
+
+ul {
+  border: 1px solid #555555;
+}
+
+li {
+  text-align: center;
+  border-bottom: 1px solid #555555;
+}
+
+li:last-child {
+  border-bottom: none;
+}
